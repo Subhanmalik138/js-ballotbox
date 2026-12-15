@@ -1,0 +1,19 @@
+{
+  "name": "ballotbox",
+  "version": "1.0.0",
+  "description": "Ranked-choice election engine: instant-runoff, Borda and plurality counting with a hash-chained audit log, HTTP API and CLI. Zero dependencies.",
+  "main": "src/index.js",
+  "bin": {
+    "ballotbox": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "demo": "node src/cli.js demo",
+    "serve": "node src/cli.js serve"
+  },
+  "keywords": ["ranked-choice", "instant-runoff", "irv", "borda", "voting", "election", "audit-log"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

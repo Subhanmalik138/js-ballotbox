@@ -1,2 +1,11 @@
-# js-ballotbox
-Ranked-choice election engine in Node.js: instant-runoff, Borda and plurality counting with hash-chained audit log, HTTP API and CLI — zero dependencies
+# BallotBox
+
+A ranked-choice election engine in plain Node.js — instant-runoff (IRV),
+Borda and plurality counting. Zero dependencies.
+
+Work in progress: counting core and election lifecycle are in; storage,
+HTTP API and CLI follow.
+
+## License
+
+MIT

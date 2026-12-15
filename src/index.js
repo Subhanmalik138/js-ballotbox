@@ -1,0 +1,6 @@
+'use strict';
+
+module.exports = {
+  ...require('./tally'),
+  ...require('./election'),
+};
